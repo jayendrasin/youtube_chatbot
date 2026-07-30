@@ -4,4 +4,5 @@ langchain
 langchain-community
 langchain-core
 langchain-google-genai
+langchain-text-splitters
 faiss-cpu
